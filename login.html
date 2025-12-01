@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form class="form">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <div class="password-field">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button type="button" onclick="togglePassword('loginPassword')">Show</button>
+    </div>
+    <button type="button" onclick="login()">Login</button>
+    <p id="loginMsg"></p>
+</form>
+
+<script src="auth.js"></script>
+</body>
+</html>
